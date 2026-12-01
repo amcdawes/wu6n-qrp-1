@@ -1,2 +1,6 @@
 bin/
 avrdude-src/
+photos/*.HEIC
+photos/*.heic
+photos/*.JPG
+photos/*.jpg
