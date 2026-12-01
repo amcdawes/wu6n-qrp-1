@@ -1,12 +1,13 @@
-# WU6N Silent Key Homebrew QRP Rig - Restoration & Preservation Project
+# WU6N (SK) Homebrew QRP-1 Rig
+## A restoration & preservation project
 
-A collaborative preservation and restoration project for a one-of-a-kind homebrew QRP (low-power amateur radio) transceiver built by **WU6N** (Silent Key).
+A collaborative preservation and restoration project for a one-of-a-kind homebrew QRP (low-power amateur radio) transceiver built by **WU6N**.
 
 ---
 
 ## 📻 About the Project
 
-This custom homebrew transceiver was built by amateur radio operator **WU6N**. To honor and preserve his craftsmanship and contributions to the amateur radio community, we are documenting the hardware, archiving the firmware, and restoring the transceiver to full working order.
+This custom homebrew transceiver was built by amateur radio operator **WU6N**. To honor and preserve his craftsmanship and contributions to the amateur radio community, we are documenting the hardware, archiving the firmware, and (hopefully!) restoring the transceiver to working order.
 
 The rig's digital controller is powered by an **Adafruit Pro Trinket 5V** (Microchip ATmega328P microcontroller running at 16 MHz with a USBtiny bootloader).
 
@@ -36,8 +37,8 @@ The rig's digital controller is powered by an **Adafruit Pro Trinket 5V** (Micro
 
 The firmware, EEPROM, and configuration fuses were safely extracted via AVRDUDE in non-destructive read-only mode (`-n` `--test-memory` and `-D` `--noerase`):
 
-* **Flash Firmware**: [`backups/20261130_142519/flash_backup.hex`](file:///home/dawes/code/wu6n/backups/20261130_142519/flash_backup.hex) (32,768 bytes)
-* **EEPROM Configuration**: [`backups/20261130_142519/eeprom_backup.hex`](file:///home/dawes/code/wu6n/backups/20261130_142519/eeprom_backup.hex) (1,024 bytes)
+* **Flash Firmware**: [`backups/20261130_142519/flash_backup.hex`](backups/20261130_142519/flash_backup.hex) (32,768 bytes)
+* **EEPROM Configuration**: [`backups/20261130_142519/eeprom_backup.hex`](backups/20261130_142519/eeprom_backup.hex) (1,024 bytes)
 * **ATmega328P Fuses**:
   * Low Fuse: `0xFF` (External 16 MHz crystal oscillator)
   * High Fuse: `0xD0` (4 KB bootloader, SPI programming enabled)
@@ -55,7 +56,13 @@ Inspection of the binary reveals the controller manages:
 
 ## 📸 Photos & Hardware Inspection
 
-*(Photos will be added to the `photos/` folder showing the front panel, PCB layout, and power input circuit.)*
+<table>
+  <tr>
+    <td align="center"><img src="photos/IMG_1415.png" alt="Controller front panel with frequency displayed" width="320"><br>Controller front panel</td>
+    <td align="center"><img src="photos/IMG_1411.png" alt="Reverse side of the controller PCB" width="320"><br>Controller PCB, reverse side</td>
+    <td align="center"><img src="photos/IMG_1408.png" alt="Close-up of components on the controller PCB" width="320"><br>Controller PCB detail</td>
+  </tr>
+</table>
 
 ---
 
